@@ -1,4 +1,4 @@
-# Wrong in the same way: finite-sample bias, not model variance, limits small-data machine-learned potentials
+# Geometric coverage reduces variance while architecture-dependent bias dominates force errors in small-data machine learning potentials
 
 This repository contains the data-processing workflows, data-selection procedures, training configurations, reference outputs, and machine-learned interatomic potential (MLIP) files associated with:
 
