@@ -366,7 +366,7 @@ These environment files record the package versions used for model development a
 
 If you use the dataset-processing workflow, data-selection procedure, MLIP training configurations, or reference models from this repository, please cite:
 
-**Wrong in the same way: finite-sample bias, not model variance, limits small-data machine-learned potentials**
+**Coverage reduces variance while architecture-dependent bias dominates force errors in small-data machine learning potentials**
 
 > Citation information will be added following publication or preprint release.
 
