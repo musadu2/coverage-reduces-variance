@@ -2,7 +2,7 @@
 
 This repository contains the data-processing workflows, data-selection procedures, training configurations, reference outputs, and machine-learned interatomic potential (MLIP) files associated with:
 
-> **Wrong in the same way: finite-sample bias, not model variance, limits small-data machine-learned potentials**
+> **Coverage reduces variance while architecture-dependent bias dominates force errors in small-data machine learning potentials**
 
 The repository is intended to support independent reproduction and validation of the computational workflow and results reported in the manuscript.
 
